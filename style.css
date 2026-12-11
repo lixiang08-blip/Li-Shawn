@@ -299,3 +299,7 @@ h3{font-size:16px}
 .portfolio-cursor.is-hover.is-pressed>span{transform:rotate(10deg) scale(.8)}
 @media(prefers-reduced-motion:reduce){.portfolio-cursor>span{transition:none}}
 @media(forced-colors:active){.portfolio-cursor>span{background:Highlight}}
+
+.showcase-video{aspect-ratio:16/9}
+.showcase-video>iframe{display:block;width:100%;height:100%;border:0}
+.showcase-video-link{margin-top:14px}
